@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/32/1a/aa/321aaa3a8d0a14d859f628e9e5759f2f.jpg" width="350" height="350" />
+  <img src="https://i.pinimg.com/736x/38/84/b0/3884b04dbcf55179aeded5db37aa37f1.jpg" width="600" height="200" />
 </p>
 <p align="center"> 
     ˗͡˗˗˗͡˗˗˗͡˗˗˗͡˗˗˗͡˗˗꒰ 𖤐 ꒱ ˗͡˗˗˗͡˗˗˗͡˗˗˗͡˗˗˗͡˗˗ 
